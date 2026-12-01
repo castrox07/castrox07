@@ -32,9 +32,9 @@ Me chamo **Felipe de Castro Gomes**, tenho **20 anos** e sou apaixonado pela ár
 
 ## 📫 Contato
 
-- GitHub: [seu-usuario](https://github.com/seu-usuario)
-- LinkedIn: [seu-perfil](https://linkedin.com/in/seu-perfil)
-- E-mail: seu-email@exemplo.com
+- GitHub: [castrox07](https://github.com/castrox07/)
+- LinkedIn: [felipe castro ](https://www.linkedin.com/in/felipe-castro-887986427/)
+- E-mail: fc7167169@gamil.com
 
 ---
 
